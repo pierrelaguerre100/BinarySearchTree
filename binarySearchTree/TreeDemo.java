@@ -66,8 +66,11 @@ class BinarySearchTree {
     in-order traversal
     */
     public void inOrderTraversal(Node root) {
-        // implement in here
-    	System.out.println("hello!");
+    	 if (root == null) return;
+
+         inOrderTraversal(root.left);
+         System.out.print(root.value + " ");
+         inOrderTraversal(root.right);
     
     }
 
